@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HealthyBody | Health Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar">
+    <a href="#" class="logo">✚ Healthy<span>Body</span></a>
+    <div class="nav-links">
+        <a href="#home">Beranda</a>
+        <a href="#calculator">Kalkulator</a>
+        <a href="#category">Kategori</a>
+        <a href="#tips">Tips Sehat</a>
+        <a href="#about">Tentang</a>
+    </div>
+</nav>
+
+<header class="hero" id="home">
+    <div class="hero-content">
+        <span class="tag">HEALTH INFORMATION WEBSITE</span>
+        <h1>Kenali Tubuhmu,<br>
+            <span>Jaga Kesehatanmu.</span>
+        </h1>
+        <p>
+            Kenali indeks massa tubuh dan dapatkan
+            informasi kesehatan melalui HealthyBody.
+        </p>
+        <a href="#calculator" class="hero-button">
+            Mulai Hitung BMI →
+        </a>
+    </div>
+
+    <div class="hero-icon">
+        <div class="health-circle">✚</div>
+        <h3>Healthy Lifestyle</h3>
+        <p>Start with a healthy habit</p>
+    </div>
+</header>
+
+<section class="intro">
+    <div>
+        <h2>Selamat Datang di HealthyBody</h2>
+        <p>
+            Website informasi kesehatan yang membantu
+            pengguna menghitung BMI serta memahami
+            pentingnya menjaga kesehatan tubuh.
+        </p>
+    </div>
+    <div class="intro-icon">♡</div>
+</section>
+
+<section class="calculator-section" id="calculator">
+
+    <div class="section-heading">
+        <span class="tag">BMI CALCULATOR</span>
+        <h2>Kalkulator Indeks Massa Tubuh</h2>
+        <p>Lengkapi data berikut untuk menghitung BMI.</p>
+    </div>
+
+    <div class="calculator-grid">
+
+        <div class="form-card">
+            <h3>✚ Data Pengguna</h3>
+            <p class="muted">Masukkan data dengan benar.</p>
+
+            <label for="usia">Usia (tahun)</label>
+            <input type="number" id="usia"
+                placeholder="Contoh: 25" min="0" max="120">
+
+            <label for="bulan">Tambahan usia (bulan)</label>
+            <input type="number" id="bulan"
+                placeholder="0 sampai 11" min="0" max="11"
+                value="0">
+
+            <label for="gender">Jenis kelamin</label>
+            <select id="gender">
+                <option value="">Pilih jenis kelamin</option>
+                <option value="male">Laki-laki</option>
+                <option value="female">Perempuan</option>
+            </select>
+
+            <label for="berat">Berat badan (kg)</label>
+            <input type="number" id="berat"
+                placeholder="Contoh: 60" min="0.1" step="0.1">
+
+            <label for="tinggi">Tinggi badan (cm)</label>
+            <input type="number" id="tinggi"
+                placeholder="Contoh: 165" min="1" step="0.1">
+
+            <button onclick="hitungBMI()">
+                Hitung BMI Sekarang →
+            </button>
+
+            <button class="reset-button"
+                onclick="resetBMI()">
+                Reset Data
+            </button>
+        </div>
+
+        <div class="result-card">
+            <span class="result-label">YOUR BMI RESULT</span>
+            <div class="result-circle">
+                <span id="nilai">--</span>
+            </div>
+            <h2 id="kategori">Hasil BMI</h2>
+            <p id="pesan">
+                Hasil perhitungan akan ditampilkan di sini.
+            </p>
+
+            <div class="result-detail">
+                <div>
+                    <span>Usia</span>
+                    <strong id="hasilUsia">--</strong>
+                </div>
+                <div>
+                    <span>Berat</span>
+                    <strong id="hasilBerat">--</strong>
+                </div>
+                <div>
+                    <span>Tinggi</span>
+                    <strong id="hasilTinggi">--</strong>
+                </div>
+            </div>
+
+            <div id="catatan" class="note">
+                BMI merupakan alat skrining, bukan diagnosis medis.
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section class="category-section" id="category">
+    <div class="section-heading">
+        <span class="tag">BMI INFORMATION</span>
+        <h2>Mengenal Kategori BMI Dewasa</h2>
+        <p>Kategori berikut berlaku untuk orang dewasa usia 20 tahun ke atas.</p>
+    </div>
+
+    <div class="category-grid">
+        <div class="category-card blue">
+            <span>01</span>
+            <h3>Berat Badan Kurang</h3>
+            <h2>Di bawah 18,5</h2>
+            <p>BMI berada di bawah rentang normal.</p>
+        </div>
+
+        <div class="category-card green">
+            <span>02</span>
+            <h3>Rentang Normal</h3>
+            <h2>18,5 – 24,9</h2>
+            <p>BMI berada dalam rentang normal.</p>
+        </div>
+
+        <div class="category-card orange">
+            <span>03</span>
+            <h3>Berat Berlebih</h3>
+            <h2>25 – 29,9</h2>
+            <p>BMI berada di atas rentang normal.</p>
+        </div>
+
+        <div class="category-card red">
+            <span>04</span>
+            <h3>Obesitas</h3>
+            <h2>30 atau lebih</h2>
+            <p>Memerlukan penilaian kesehatan lebih lanjut.</p>
+        </div>
+    </div>
+</section>
+
+<section class="tips-section" id="tips">
+    <div class="section-heading">
+        <span class="tag">HEALTHY LIFESTYLE</span>
+        <h2>Tips Menjaga Kesehatan</h2>
+        <p>Kebiasaan sederhana untuk mendukung kesehatan tubuh.</p>
+    </div>
+
+    <div class="tips-grid">
+        <article class="tip-card">
+            <div class="tip-icon">🥗</div>
+            <h3>Makanan Bergizi</h3>
+            <p>Konsumsi makanan beragam dan bergizi seimbang.</p>
+        </article>
+
+        <article class="tip-card">
+            <div class="tip-icon">💧</div>
+            <h3>Minum Air</h3>
+            <p>Penuhi kebutuhan cairan tubuh setiap hari.</p>
+        </article>
+
+        <article class="tip-card">
+            <div class="tip-icon">🏃</div>
+            <h3>Aktivitas Fisik</h3>
+            <p>Lakukan aktivitas fisik sesuai kemampuan.</p>
+        </article>
+
+        <article class="tip-card">
+            <div class="tip-icon">🌙</div>
+            <h3>Tidur Cukup</h3>
+            <p>Jaga pola tidur dan waktu istirahat.</p>
+        </article>
+    </div>
+</section>
+
+<section class="about-section" id="about">
+    <div>
+        <span class="tag">ABOUT HEALTHYBODY</span>
+        <h2>Tentang Website Kami</h2>
+        <p>
+            HealthyBody merupakan website edukasi kesehatan
+            yang dibuat untuk membantu masyarakat mengenal
+            indeks massa tubuh serta memperoleh informasi
+            dasar mengenai pola hidup sehat.
+        </p>
+        <p>
+            Website ini merupakan media informasi dan
+            pembelajaran digital, bukan pengganti pemeriksaan
+            atau konsultasi tenaga kesehatan.
+        </p>
+    </div>
+    <div class="about-symbol">♡</div>
+</section>
+
+<footer>
+    <h2>✚ HealthyBody</h2>
+    <p>Health Information & BMI Calculator</p>
+    <p>© 2026 HealthyBody. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+<section id="calculator" class="card"></section>

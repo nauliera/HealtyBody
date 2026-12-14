@@ -1,0 +1,648 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', Arial, sans-serif;
+    background: #f5f9fc;
+    color: #23364d;
+    line-height: 1.7;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 8%;
+    background: white;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.05);
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: 800;
+    color: #176b87;
+    text-decoration: none;
+}
+
+.logo span {
+    color: #36b69a;
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: #45596d;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.nav-links a:hover {
+    color: #26a88c;
+}
+
+.hero {
+    min-height: 440px;
+    padding: 80px 10%;
+    background: linear-gradient(120deg, #e3f5fa, #e4f8ef);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.tag {
+    color: #219c88;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.hero h1 {
+    font-size: clamp(32px, 5vw, 53px);
+    line-height: 1.25;
+    margin: 20px 0;
+    color: #173d59;
+}
+
+.hero h1 span {
+    color: #1eaa91;
+}
+
+.hero p {
+    color: #63798a;
+    max-width: 470px;
+    margin-bottom: 25px;
+}
+
+.hero-button {
+    display: inline-block;
+    background: #198c82;
+    color: white;
+    padding: 13px 25px;
+    border-radius: 9px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.hero-button:hover {
+    background: #126d68;
+    transform: translateY(-3px);
+}
+
+.hero-icon {
+    text-align: center;
+    min-width: 220px;
+}
+
+.health-circle {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    background: white;
+    color: #20aa90;
+    display: grid;
+    place-items: center;
+    font-size: 100px;
+    margin: auto auto 15px;
+    box-shadow: 0 10px 30px #c8e8df;
+}
+
+.hero-icon h3 {
+    color: #176b87;
+}
+
+.hero-icon p {
+    font-size: 12px;
+    margin: 0;
+}
+
+.intro {
+    padding: 55px 10%;
+    background: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.intro h2 {
+    color: #176b87;
+    margin-bottom: 10px;
+}
+
+.intro p {
+    max-width: 720px;
+    color: #687b8d;
+    font-size: 14px;
+}
+
+.intro-icon {
+    color: #35b59b;
+    font-size: 65px;
+}
+
+.calculator-section,
+.category-section,
+.tips-section {
+    padding: 75px 8%;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-heading h2 {
+    color: #183f5b;
+    font-size: clamp(22px, 3vw, 30px);
+    margin: 10px 0;
+}
+
+.section-heading p {
+    color: #718397;
+    font-size: 13px;
+}
+
+.calculator-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    max-width: 950px;
+    margin: auto;
+    gap: 25px;
+}
+
+.form-card,
+.result-card {
+    padding: 32px;
+    border-radius: 18px;
+    box-shadow: 0 8px 30px rgba(30,70,100,0.08);
+}
+
+.form-card {
+    background: white;
+}
+
+.form-card h3 {
+    color: #176b87;
+    margin-bottom: 5px;
+}
+
+.muted {
+    color: #8795a5;
+    font-size: 12px;
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+    margin-top: 16px;
+    color: #344d63;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 12px;
+    margin-top: 7px;
+    border: 1px solid #dce6ec;
+    background: #f9fcfd;
+    border-radius: 8px;
+    font-family: inherit;
+    outline: none;
+}
+
+input:focus,
+select:focus {
+    border-color: #22a890;
+    box-shadow: 0 0 0 3px rgba(34,168,144,0.1);
+}
+
+button {
+    width: 100%;
+    padding: 13px;
+    margin-top: 23px;
+    background: #198c82;
+    border: none;
+    color: white;
+    border-radius: 9px;
+    font-family: inherit;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #126c69;
+}
+
+.reset-button {
+    background: #eaf1f5;
+    color: #476174;
+    margin-top: 10px;
+}
+
+.reset-button:hover {
+    background: #dce8ed;
+}
+
+.result-card {
+    background: linear-gradient(150deg, #176b87, #1aa88e);
+    color: white;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.result-label {
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.result-circle {
+    width: 145px;
+    height: 145px;
+    margin: 25px auto;
+    background: white;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    border: 8px solid #a5e7d5;
+    color: #168d7c;
+    font-size: 40px;
+    font-weight: 800;
+}
+
+.result-card h2 {
+    margin-bottom: 8px;
+}
+
+.result-card p {
+    font-size: 13px;
+}
+
+.result-detail {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+    margin-top: 25px;
+    padding: 15px 5px;
+    background: rgba(255,255,255,0.14);
+    border-radius: 10px;
+}
+
+.result-detail div {
+    display: flex;
+    flex-direction: column;
+    font-size: 11px;
+}
+
+.result-detail strong {
+    font-size: 13px;
+}
+
+.note {
+    font-size: 11px;
+    background: rgba(255,255,255,0.13);
+    border-radius: 8px;
+    padding: 12px;
+    margin-top: 15px;
+}
+
+.category-section {
+    background: white;
+}
+
+.category-grid,
+.tips-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.category-card,
+.tip-card {
+    padding: 24px;
+    background: #f8fbfd;
+    border-radius: 14px;
+    border: 1px solid #e7eef3;
+    transition: 0.3s;
+}
+
+.category-card:hover,
+.tip-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px #dce8ee;
+}
+
+.category-card span {
+    font-size: 12px;
+    font-weight: bold;
+    color: #7890a2;
+}
+
+.category-card h3 {
+    font-size: 15px;
+    margin: 15px 0 8px;
+}
+
+.category-card h2 {
+    font-size: 20px;
+}
+
+.category-card p,
+.tip-card p {
+    color: #788a99;
+    font-size: 12px;
+    margin-top: 8px;
+}
+
+.blue h2 { color: #4286c8; }
+.green h2 { color: #27a77d; }
+.orange h2 { color: #df963e; }
+.red h2 { color: #dc6868; }
+
+.tip-card {
+    background: white;
+    text-align: center;
+}
+
+.tip-icon {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.tip-card h3 {
+    color: #176b87;
+    font-size: 15px;
+}
+
+.about-section {
+    padding: 65px 10%;
+    background: #e9f5f5;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+}
+
+.about-section h2 {
+    color: #176b87;
+    margin: 12px 0;
+}
+
+.about-section p {
+    max-width: 720px;
+    color: #627a8a;
+    font-size: 13px;
+    margin-bottom: 12px;
+}
+
+.about-symbol {
+    font-size: 100px;
+    color: #27aa92;
+}
+
+footer {
+    text-align: center;
+    padding: 35px 15px;
+    background: #163e58;
+    color: white;
+}
+
+footer h2 {
+    color: #6cddbf;
+    margin-bottom: 5px;
+}
+
+footer p {
+    font-size: 12px;
+    color: #d0e2e9;
+    margin-top: 5px;
+}
+
+@media(max-width: 850px) {
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 13px;
+    }
+
+    .hero {
+        text-align: center;
+        flex-direction: column;
+    }
+
+    .hero-content {
+        margin: auto;
+    }
+
+    .hero p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .calculator-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .category-grid,
+    .tips-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media(max-width: 500px) {
+    .calculator-section,
+    .category-section,
+    .tips-section {
+        padding: 50px 5%;
+    }
+
+    .form-card,
+    .result-card {
+        padding: 22px;
+    }
+
+    .category-grid,
+    .tips-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .intro,
+    .about-section {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero {
+        padding: 60px 6%;
+    }
+}
+function hitungBMI() {
+
+    // Mengambil data dari formulir
+    const usia = Number(document.getElementById("usia").value);
+    const bulan = Number(document.getElementById("bulan").value);
+    const gender = document.getElementById("gender").value;
+    const berat = Number(document.getElementById("berat").value);
+    const tinggi = Number(document.getElementById("tinggi").value);
+
+    // Mengambil tempat untuk menampilkan hasil
+    const nilai = document.getElementById("nilai");
+    const kategori = document.getElementById("kategori");
+    const pesan = document.getElementById("pesan");
+    const catatan = document.getElementById("catatan");
+
+    // Memeriksa data
+    if (
+        !Number.isInteger(usia) ||
+        !Number.isInteger(bulan) ||
+        usia < 0 || usia > 120 ||
+        bulan < 0 || bulan > 11 ||
+        !gender ||
+        berat <= 0 || berat > 500 ||
+        tinggi <= 0 || tinggi > 250
+    ) {
+        alert("Periksa kembali semua data yang dimasukkan!");
+        return;
+    }
+
+    const usiaTotal = usia + bulan / 12;
+
+    // Menampilkan data pengguna
+    document.getElementById("hasilUsia").innerHTML =
+        usia + " th " + bulan + " bln";
+
+    document.getElementById("hasilBerat").innerHTML =
+        berat + " kg";
+
+    document.getElementById("hasilTinggi").innerHTML =
+        tinggi + " cm";
+
+    // Penilaian bayi di bawah 2 tahun
+    if (usiaTotal < 2) {
+
+        nilai.innerHTML = "--";
+        kategori.innerHTML = "Penilaian pertumbuhan bayi";
+
+        pesan.innerHTML =
+            "Untuk usia di bawah 2 tahun, penilaian menggunakan berat badan menurut panjang badan, bukan kategori BMI dewasa.";
+
+        catatan.innerHTML =
+            "Gunakan standar pertumbuhan WHO dan konsultasikan hasil pengukuran dengan tenaga kesehatan.";
+
+        return;
+    }
+
+    // Menghitung BMI
+    const tinggiMeter = tinggi / 100;
+    const bmi = berat / (tinggiMeter * tinggiMeter);
+
+    nilai.innerHTML = bmi.toFixed(1);
+
+    // Penilaian anak dan remaja
+    if (usiaTotal < 20) {
+
+        kategori.innerHTML = "BMI berdasarkan usia";
+
+        pesan.innerHTML =
+            "Angka BMI berhasil dihitung. Kategorinya belum ditentukan karena anak dan remaja membutuhkan perbandingan dengan kurva BMI menurut usia dan jenis kelamin.";
+
+        catatan.innerHTML =
+            "Silakan gunakan standar pertumbuhan WHO BMI-for-age untuk penilaian lebih lanjut. Jangan gunakan batas kategori BMI dewasa.";
+
+        return;
+    }
+
+    // Kategori BMI untuk orang dewasa
+    if (bmi < 18.5) {
+
+        kategori.innerHTML = "Di bawah rentang normal";
+
+        pesan.innerHTML =
+            "Hasil BMI berada di bawah rentang normal dewasa.";
+
+        catatan.innerHTML =
+            "BMI bukan diagnosis. Konsultasikan kondisi kesehatan jika memiliki kekhawatiran.";
+
+    } else if (bmi < 25) {
+
+        kategori.innerHTML = "Rentang normal";
+
+        pesan.innerHTML =
+            "Hasil BMI berada dalam rentang normal dewasa.";
+
+        catatan.innerHTML =
+            "Tetap perhatikan pola makan, aktivitas fisik, dan kesehatan secara keseluruhan.";
+
+    } else if (bmi < 30) {
+
+        kategori.innerHTML = "Berat badan berlebih";
+
+        pesan.innerHTML =
+            "Hasil BMI berada pada kategori berat badan berlebih menurut klasifikasi dewasa.";
+
+        catatan.innerHTML =
+            "BMI merupakan alat skrining dan perlu dilihat bersama faktor kesehatan lainnya.";
+
+    } else {
+
+        kategori.innerHTML = "Obesitas";
+
+        pesan.innerHTML =
+            "Hasil BMI berada pada kategori obesitas menurut klasifikasi dewasa.";
+
+        catatan.innerHTML =
+            "Pertimbangkan pemeriksaan dan konsultasi dengan tenaga kesehatan.";
+    }
+}
+
+// Fungsi menghapus data
+function resetBMI() {
+
+    document.getElementById("usia").value = "";
+    document.getElementById("bulan").value = "0";
+    document.getElementById("gender").value = "";
+    document.getElementById("berat").value = "";
+    document.getElementById("tinggi").value = "";
+
+    document.getElementById("nilai").innerHTML = "--";
+
+    document.getElementById("kategori").innerHTML =
+        "Hasil BMI";
+
+    document.getElementById("pesan").innerHTML =
+        "Hasil perhitungan akan ditampilkan di sini.";
+
+    document.getElementById("hasilUsia").innerHTML = "--";
+    document.getElementById("hasilBerat").innerHTML = "--";
+    document.getElementById("hasilTinggi").innerHTML = "--";
+
+    document.getElementById("catatan").innerHTML =
+        "BMI merupakan alat skrining, bukan diagnosis medis.";
+}
